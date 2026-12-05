@@ -4,7 +4,7 @@ A full-stack web app for students to track scholarship applications, deadlines, 
 
 **Group members:**
 - Uswa Ejaz
-- _Partner name_
+- Tahreem Fatima
 
 ## Features
 
